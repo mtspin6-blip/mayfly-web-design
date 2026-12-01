@@ -1,0 +1,17 @@
+{
+  "slug": "what-is-local-seo",
+  "keyword": "what is local seo in digital marketing",
+  "pillar": "local-seo",
+  "format": "glossary",
+  "queuedAt": "2026-12-01T05:59:10.112Z",
+  "gateText": "PASS length: 1404 words (700-1800)\nPASS direct-answer: first paragraph 64 words (50-75)\nPASS title-meta: title 49 (<=60), description 150 (140-155)\nPASS headings: 7 H2s, 7 questions, 0 colon-style\nPASS faq: 5 items, 40-60 words each\nPASS sources: 9 sources, all stats cited\nPASS internal-links: 5 links incl. a service page\nPASS duplicate: max similarity 1% (how-to-get-google-business-profile), limit 50%\nPASS banned-patterns: clean\nPASS keyword-stuffing: density 0.50% (<2%), in 0/7 H2s (<=30%)\nPASS offer-accuracy: prices match config\nPASS quotes: no long quotes\nPASS schema: BlogPosting/Organization/FAQPage/BreadcrumbList inputs valid\nPASS readability: Flesch-Kincaid grade 6.4 (<=9)\nPASS style: sd 6.4, 4.0 contractions/100w\nPASS variety: differs from recent posts\nPASS build: npm run build succeeded\nPASS jsonld-validate: JSON-LD, titles, canonicals valid\nPASS performance: mobile performance median 92 of [92, 92, 94] (>=90)",
+  "scores": {
+    "helpfulness": 5,
+    "originalValue": 5,
+    "accuracy": 4,
+    "specificity": 4,
+    "voice": 4,
+    "intentMatch": 5,
+    "honesty": 5
+  }
+}

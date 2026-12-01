@@ -132,3 +132,5 @@ Surprise costs tend to hide in the fine print. These questions catch them early:
 If a quote can't answer all seven in writing, keep shopping. For Montana-specific context on what local businesses face, see our [Montana website cost guide](/blog/montana-website-cost-guide/).
 
 Related: [How to Do Booking for a Small Business: 7-Step Setup](/blog/small-business-booking-setup/)
+
+Related: [Do I Need a Website for My Small Business? A Decision Guide](/blog/do-i-need-a-website-small-business/)

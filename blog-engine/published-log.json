@@ -112,5 +112,24 @@
       "honesty": 5
     },
     "status": "live"
+  },
+  {
+    "slug": "do-i-need-a-website-small-business",
+    "keyword": "do i need a website for my small business",
+    "title": "Do I Need a Website for My Small Business? A Decision Guide",
+    "format": "decision-guide",
+    "pillar": "website-problems",
+    "publishedAt": "2026-12-01T05:32:07.378Z",
+    "gateSummary": "all gates passed",
+    "editorScores": {
+      "helpfulness": 4,
+      "originalValue": 4,
+      "accuracy": 3,
+      "specificity": 4,
+      "voice": 4,
+      "intentMatch": 5,
+      "honesty": 5
+    },
+    "status": "live"
   }
 ]

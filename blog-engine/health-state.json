@@ -96,6 +96,11 @@
       "at": "2026-11-24T23:46:44.326Z",
       "ok": true,
       "reason": "last post went out 0.9 days ago (twice-weekly needs 3); queued 0; set aside 0"
+    },
+    {
+      "at": "2026-12-01T05:59:10.120Z",
+      "ok": true,
+      "reason": "published do-i-need-a-website-small-business; queued 1; set aside 0"
     }
   ],
   "siteImpressionsHistory": [

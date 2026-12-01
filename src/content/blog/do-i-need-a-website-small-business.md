@@ -30,7 +30,7 @@ faq:
     a: Yes. Both monthly plans have a 6-month minimum term. Starter is $59 a month and Business is $99 a month. If you'd rather pay once a year, Starter is $599 and Business is $999, which costs less than twelve monthly payments.
   - q: What should I do this week if I'm not ready for a website?
     a: "Claim and verify your Google Business Profile, then fill in every field: hours, services, service area, phone and photos. Ask a few happy customers for reviews. If you can, register a domain name now so it's yours when you do build. That keeps your options open."
-date: "2026-11-23"
+date: "2026-11-30"
 author: Mayfly Web Design
 draft: false
 ---
