@@ -101,6 +101,11 @@
       "at": "2026-12-01T05:59:10.120Z",
       "ok": true,
       "reason": "published do-i-need-a-website-small-business; queued 1; set aside 0"
+    },
+    {
+      "at": "2026-12-01T09:41:03.844Z",
+      "ok": true,
+      "reason": "last post went out 0.2 days ago (twice-weekly needs 3); queued 0; set aside 0"
     }
   ],
   "siteImpressionsHistory": [
