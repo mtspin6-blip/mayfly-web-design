@@ -116,6 +116,11 @@
       "at": "2026-12-08T04:14:43.707Z",
       "ok": true,
       "reason": "published how-does-schema-markup-work; queued 1; set aside 0"
+    },
+    {
+      "at": "2026-12-08T06:56:56.743Z",
+      "ok": true,
+      "reason": "hard cap: already published today; queued 0; set aside 0"
     }
   ],
   "siteImpressionsHistory": [
