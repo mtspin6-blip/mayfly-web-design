@@ -36,7 +36,7 @@ faq:
     a: Not in a hurry. Google cut back FAQ rich results in August 2023, so the markup rarely earns a bigger listing now. Keep it if it matches visible questions on the page. If those questions are gone, delete the markup so it doesn't describe content readers can't see.
   - q: Will schema markup help my business show up in ChatGPT?
     a: We can't promise that. Bing's Fabrice Canel said in March 2025 that Bing processes schema for web search and Copilot, and Google says its AI Overviews need no special schema. We don't have official ChatGPT documentation on schema to point you to, so treat accurate markup as housekeeping, not a guaranteed way in.
-date: "2026-11-23"
+date: "2026-12-07"
 author: Mayfly Web Design
 draft: false
 ---

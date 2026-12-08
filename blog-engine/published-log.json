@@ -131,5 +131,24 @@
       "honesty": 5
     },
     "status": "live"
+  },
+  {
+    "slug": "how-does-schema-markup-work",
+    "keyword": "how does schema markup work",
+    "title": "How Does Schema Markup Work? 7 Myths vs. Facts",
+    "format": "myth-vs-fact",
+    "pillar": "ai-search",
+    "publishedAt": "2026-12-08T03:59:27.645Z",
+    "gateSummary": "all gates passed",
+    "editorScores": {
+      "helpfulness": 5,
+      "originalValue": 4,
+      "accuracy": 5,
+      "specificity": 4,
+      "voice": 4,
+      "intentMatch": 5,
+      "honesty": 3
+    },
+    "status": "live"
   }
 ]

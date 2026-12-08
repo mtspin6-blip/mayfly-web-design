@@ -1,0 +1,17 @@
+{
+  "slug": "local-business-schema-markup",
+  "keyword": "schema markup for local business",
+  "pillar": "ai-search",
+  "format": "how-to",
+  "queuedAt": "2026-12-08T04:14:43.700Z",
+  "gateText": "PASS length: 1368 words (700-1800)\nPASS direct-answer: first paragraph 69 words (50-75)\nPASS title-meta: title 49 (<=60), description 150 (140-155)\nPASS headings: 8 H2s, 8 questions, 0 colon-style\nPASS faq: 4 items, 40-60 words each\nPASS sources: 16 sources, all stats cited\nPASS internal-links: 4 links incl. a service page\nPASS duplicate: max similarity 1% (how-does-schema-markup-work), limit 50%\nPASS banned-patterns: clean\nPASS keyword-stuffing: density 1.10% (<2%), in 0/8 H2s (<=30%)\nPASS offer-accuracy: prices match config\nPASS quotes: no long quotes\nPASS schema: BlogPosting/Organization/FAQPage/BreadcrumbList inputs valid\nPASS readability: Flesch-Kincaid grade 6.9 (<=9)\nPASS style: sd 9.7, 3.3 contractions/100w\nPASS variety: differs from recent posts\nPASS build: npm run build succeeded\nPASS jsonld-validate: JSON-LD, titles, canonicals valid\nPASS performance: mobile performance median 100 of [99, 100, 100] (>=90)",
+  "scores": {
+    "helpfulness": 5,
+    "originalValue": 5,
+    "accuracy": 4,
+    "specificity": 5,
+    "voice": 4,
+    "intentMatch": 5,
+    "honesty": 5
+  }
+}
