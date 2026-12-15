@@ -126,6 +126,11 @@
       "at": "2026-12-09T01:11:55.751Z",
       "ok": true,
       "reason": "last post went out 0.9 days ago (twice-weekly needs 3); queued 0; set aside 0"
+    },
+    {
+      "at": "2026-12-15T12:03:42.855Z",
+      "ok": true,
+      "reason": "published what-is-local-seo; queued 1; set aside 0"
     }
   ],
   "siteImpressionsHistory": [

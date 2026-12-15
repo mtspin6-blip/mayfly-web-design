@@ -150,5 +150,24 @@
       "honesty": 3
     },
     "status": "live"
+  },
+  {
+    "slug": "what-is-local-seo",
+    "keyword": "what is local seo in digital marketing",
+    "title": "What Is Local SEO in Digital Marketing? Key Terms",
+    "format": "glossary",
+    "pillar": "local-seo",
+    "publishedAt": "2026-12-15T11:51:12.067Z",
+    "gateSummary": "all gates passed",
+    "editorScores": {
+      "helpfulness": 5,
+      "originalValue": 5,
+      "accuracy": 4,
+      "specificity": 4,
+      "voice": 4,
+      "intentMatch": 5,
+      "honesty": 5
+    },
+    "status": "live"
   }
 ]

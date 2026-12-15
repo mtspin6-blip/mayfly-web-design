@@ -38,7 +38,7 @@ faq:
     a: Yes. Bing has its own business listing, called Bing Places for Business. According to BrightLocal, Bing describes its local algorithm as based mainly on relevance, distance and popularity, which lines up closely with Google's three factors. Setting up both listings costs nothing, so most owners should claim both.
   - q: Is local SEO the same as Google Maps marketing?
     a: Mostly overlapping, not identical. Your Google Business Profile is what shows in Maps, so Maps is a big part of local SEO. But local SEO also covers Bing, your reviews, directory listings and your own website's service and location pages. Maps marketing is one slice of it.
-date: "2026-11-30"
+date: "2026-12-15"
 author: Mayfly Web Design
 draft: false
 ---

@@ -140,3 +140,5 @@ Put that list on your calendar for the first Monday of each month and it stops b
 Related: [What Is Generative Engine Optimization? GEO vs SEO Compared](/blog/what-is-generative-engine-optimization/)
 
 Related: [How Does Schema Markup Work? 7 Myths vs. Facts](/blog/how-does-schema-markup-work/)
+
+Related: [What Is Local SEO in Digital Marketing? Key Terms](/blog/what-is-local-seo/)
