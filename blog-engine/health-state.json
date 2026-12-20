@@ -1,6 +1,6 @@
 {
   "cadence": "twice-weekly",
-  "consecutiveHealthy": 11,
+  "consecutiveHealthy": 12,
   "runs": [
     {
       "at": "2026-10-05T19:32:04.225Z",
@@ -187,9 +187,13 @@
     {
       "at": "2026-12-14T05:22:19.177Z",
       "twoWeekImpressions": 0
+    },
+    {
+      "at": "2026-12-20T18:57:11.297Z",
+      "twoWeekImpressions": 0
     }
   ],
-  "lastCheck": "2026-12-14T05:22:19.177Z",
+  "lastCheck": "2026-12-20T18:57:11.297Z",
   "nextPublishAt": {
     "slot": "2026-10-05:mon",
     "at": "2026-10-05T13:08:50.744Z"
