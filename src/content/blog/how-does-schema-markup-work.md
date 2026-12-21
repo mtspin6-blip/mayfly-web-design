@@ -164,3 +164,5 @@ Want to check your own site this week? It takes about ten minutes.
 - Re-test after every edit.
 
 If you'd rather have someone else look, book a free call and we'll go over your site's markup with you, page by page, and tell you plainly what's worth fixing and what you can leave alone. Schema also comes up in our [SEO and AI search work](/services/seo-gaio/) and when we build a [website](/services/website-design/).
+
+Related: [Schema Markup for Local Business: A 6-Step How-To](/blog/local-business-schema-markup/)

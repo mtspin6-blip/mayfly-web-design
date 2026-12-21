@@ -50,7 +50,7 @@ faq:
     a: You can add the code, but it won't earn stars. Google recommends review and aggregateRating markup only for sites that collect reviews about other businesses, and pages with self-serving reviews aren't eligible for the star feature. Ask happy customers for Google reviews on your Business Profile instead.
   - q: How do I mark up multiple locations or seasonal hours?
     a: Give each location its own page and its own LocalBusiness block with that spot's address, phone and hours. For seasonal hours, add an openingHoursSpecification with validFrom and validThrough dates in YYYY-MM-DD format. A shop that closes for winter, for example, can mark those exact dates instead of leaving stale hours up.
-date: "2026-12-07"
+date: "2026-12-21"
 author: Mayfly Web Design
 draft: false
 ---

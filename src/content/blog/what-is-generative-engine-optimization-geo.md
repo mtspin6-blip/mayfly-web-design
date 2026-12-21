@@ -158,3 +158,5 @@ You can do all of this yourself. It's mostly checking settings and writing bette
 Related: [What Is Generative Engine Optimization? GEO vs SEO Compared](/blog/what-is-generative-engine-optimization/)
 
 Related: [How Does Schema Markup Work? 7 Myths vs. Facts](/blog/how-does-schema-markup-work/)
+
+Related: [Schema Markup for Local Business: A 6-Step How-To](/blog/local-business-schema-markup/)

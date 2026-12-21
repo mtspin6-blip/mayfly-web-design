@@ -169,5 +169,24 @@
       "honesty": 5
     },
     "status": "live"
+  },
+  {
+    "slug": "local-business-schema-markup",
+    "keyword": "schema markup for local business",
+    "title": "Schema Markup for Local Business: A 6-Step How-To",
+    "format": "how-to",
+    "pillar": "ai-search",
+    "publishedAt": "2026-12-21T22:23:31.994Z",
+    "gateSummary": "all gates passed",
+    "editorScores": {
+      "helpfulness": 5,
+      "originalValue": 5,
+      "accuracy": 4,
+      "specificity": 5,
+      "voice": 4,
+      "intentMatch": 5,
+      "honesty": 5
+    },
+    "status": "live"
   }
 ]

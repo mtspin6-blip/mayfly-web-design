@@ -146,3 +146,5 @@ We don't have client numbers to share on this. Mayfly is new, and we'd rather po
 This week, type yoursite.com/robots.txt into a browser and look for OAI-SearchBot, Googlebot and Bingbot. If any of them is blocked, that's your first fix, and it costs nothing.
 
 Related: [How Does Schema Markup Work? 7 Myths vs. Facts](/blog/how-does-schema-markup-work/)
+
+Related: [Schema Markup for Local Business: A 6-Step How-To](/blog/local-business-schema-markup/)
