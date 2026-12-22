@@ -151,6 +151,11 @@
       "at": "2026-12-22T02:29:57.417Z",
       "ok": true,
       "reason": "hard cap: already published today; queued 0; set aside 0"
+    },
+    {
+      "at": "2026-12-22T20:42:40.389Z",
+      "ok": true,
+      "reason": "last post went out 0.9 days ago (twice-weekly needs 3); queued 0; set aside 0"
     }
   ],
   "siteImpressionsHistory": [
